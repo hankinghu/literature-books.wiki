@@ -48,6 +48,17 @@
 22、
 ## 政治
 
+## 哲学
+
+1、[沉思录](https://github.com/hankinghu/literature-books/blob/master/%E6%B2%89%E6%80%9D%E5%BD%95.txt)
+
+2、[中国哲学史](https://github.com/hankinghu/literature-books/blob/master/%E5%86%AF%E5%8F%8B%E5%85%B0%E3%80%8A%E4%B8%AD%E5%9B%BD%E5%93%B2%E5%AD%A6%E5%8F%B2%E3%80%8B.pdf)
+
+3、[社会契约论](https://github.com/hankinghu/literature-books/blob/master/%E7%A4%BE%E4%BC%9A%E5%A5%91%E7%BA%A6%E8%AE%BA.txt)
+
+4、[形而上学](https://github.com/hankinghu/literature-books/blob/master/%E5%BD%A2%E8%80%8C%E4%B8%8A%E5%AD%A6.txt)
+
+5、[忏悔录](https://github.com/hankinghu/literature-books/blob/master/%E5%BF%8F%E6%82%94%E5%BD%95.txt)
 
 
 ## 文学
