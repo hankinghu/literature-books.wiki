@@ -226,8 +226,29 @@
 
 23、[邻家的百万富翁](https://github.com/hankinghu/literature-books/blob/master/%E9%82%BB%E5%AE%B6%E7%9A%84%E7%99%BE%E4%B8%87%E5%AF%8C%E7%BF%81.txt)
 
-24、
+
 ## 军事
+1、[c型包围](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8AC%E5%BD%A2%E5%8C%85%E5%9B%B4%E3%80%8B%E6%88%B4%E6%97%AD%20-%20%E5%89%AF%E6%9C%AC.txt)
+
+2、[嗜血的皇冠](https://github.com/hankinghu/literature-books/blob/master/%E5%97%9C%E8%A1%80%E7%9A%84%E7%9A%87%E5%86%A0.txt)
+
+3、[大败局](https://github.com/hankinghu/literature-books/blob/master/%E5%A4%A7%E8%B4%A5%E5%B1%80.txt)
+
+4、[戴旭文集2007](https://github.com/hankinghu/literature-books/blob/master/%E6%88%B4%E6%97%AD2007%E6%96%87%E9%9B%86.txt)
+
+5、[戴旭文集2008](https://github.com/hankinghu/literature-books/blob/master/%E6%88%B4%E6%97%AD2008%E6%96%87%E9%9B%86.txt)
+
+6、[戴旭文集2009](https://github.com/hankinghu/literature-books/blob/master/%E6%88%B4%E6%97%AD2009%E6%96%87%E9%9B%86.txt)
+
+7、[戴旭文集2010](https://github.com/hankinghu/literature-books/blob/master/%E6%88%B4%E6%97%AD2010%E6%96%87%E9%9B%86.txt)
+
+8、[无名高地有了名](https://github.com/hankinghu/literature-books/blob/master/%E6%97%A0%E5%90%8D%E9%AB%98%E5%9C%B0%E6%9C%89%E4%BA%86%E5%90%8D.txt)
+
+9、[看懂世界格局的第一本书](https://github.com/hankinghu/literature-books/blob/master/%E7%9C%8B%E6%87%82%E4%B8%96%E7%95%8C%E6%A0%BC%E5%B1%80%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9C%AC%E4%B9%A6.txt)
+
+10、[美国的帝国战略](https://github.com/hankinghu/literature-books/blob/master/%E7%BE%8E%E5%9B%BD%E7%9A%84%E5%B8%9D%E5%9B%BD%E6%88%98%E7%95%A5-%E4%B8%AD%E5%9B%BD%E9%9D%A2%E4%B8%B4%E7%9A%84%E5%8D%B1%E6%9C%BA%EF%BC%88%E6%88%B4%E6%97%AD%E4%B8%8A%E6%A0%A1%E6%B7%B1%E5%9C%B3%E6%BC%94%E8%AE%B2%E5%85%A8%E6%96%87%E5%92%8C%E6%8F%90%E9%97%AE%E8%8A%82%E5%BD%95%EF%BC%89.txt)
+
+11、
 ## 人物传记
 
 1、[大师徐悲鸿](https://github.com/hankinghu/literature-books/blob/master/ePUBw.COM%20-%20%E5%A4%A7%E5%B8%88%E5%BE%90%E6%82%B2%E9%B8%BF.mobi)
