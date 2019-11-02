@@ -137,6 +137,7 @@
 
 43、[红楼梦](https://github.com/hankinghu/literature-books/blob/master/%E7%BA%A2%E6%A5%BC%E6%A2%A6.txt)
 
+44、[血色浪漫](https://github.com/hankinghu/literature-books/blob/master/%E8%A1%80%E8%89%B2%E6%B5%AA%E6%BC%AB.txt)
 
 ## 武侠
 
@@ -181,6 +182,20 @@
 20、[雪山飞狐](https://github.com/hankinghu/literature-books/blob/master/%E9%9B%AA%E5%B1%B1%E9%A3%9E%E7%8B%90.pdf)
 
 ## 心理学
+
+1、[别和她说话](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E5%88%AB%E5%92%8C%E5%A5%B9%E8%AF%B4%E8%AF%9D%E3%80%8B%E9%81%87%E7%91%BE.txt)
+
+2、[唤醒心中的巨人](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E5%94%A4%E9%86%92%E5%BF%83%E4%B8%AD%E7%9A%84%E5%B7%A8%E4%BA%BA%E3%80%8B.txt)
+
+3、[激发无限的潜力](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E6%BF%80%E5%8F%91%E6%97%A0%E9%99%90%E7%9A%84%E6%BD%9C%E5%8A%9B%E3%80%8B%EF%BC%88%E5%AE%89%E4%B8%9C%E5%B0%BC-%E7%BD%97%E5%AE%BE%EF%BC%89.txt)
+
+4、[吸引力法则](https://github.com/hankinghu/literature-books/blob/master/%E5%90%B8%E5%BC%95%E5%8A%9B%E6%B3%95%E5%88%99.txt)
+
+5、[性心理学](https://github.com/hankinghu/literature-books/blob/master/%E6%80%A7%E5%BF%83%E7%90%86%E5%AD%A6.txt)
+
+6、[苏菲的世界](https://github.com/hankinghu/literature-books/blob/master/%E8%8B%8F%E8%8F%B2%E7%9A%84%E4%B8%96%E7%95%8C.txt)
+
+7、
 ## 经济金融
 1、[穷人的银行](https://github.com/hankinghu/literature-books/blob/master/%255B%E4%BC%A0%E8%AE%B0%255D%E7%A9%B7%E4%BA%BA%E7%9A%84%E9%93%B6%E8%A1%8C%E5%AE%B6.txt)
 
