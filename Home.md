@@ -1,6 +1,50 @@
 ## Welcome to the literature-books wiki!
 花时间整理书籍：分为历史，政治，文学，武侠，心理学，经济，军事，人物传记等。
 ## 历史
+
+1、[全球通史](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E5%85%A8%E7%90%83%E9%80%9A%E5%8F%B2%E3%80%8B.txt)
+
+2、[万历十五年](https://github.com/hankinghu/literature-books/blob/master/%E4%B8%87%E5%8E%86%E5%8D%81%E4%BA%94%E5%B9%B4.txt)
+
+3、[大明王朝的七张面孔](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E5%A4%A7%E6%98%8E%E7%8E%8B%E6%9C%9D%E7%9A%84%E4%B8%83%E5%BC%A0%E9%9D%A2%E5%AD%94%E3%80%8B(%E2%85%A0%2B%E2%85%A1%E7%BB%88%E7%BB%93%E7%AF%87)%EF%BC%88%E5%AE%8C%E7%BB%93%EF%BC%89%E4%BD%9C%E8%80%85%EF%BC%9A%E5%BC%A0%E5%AE%8F%E6%9D%B0.txt)
+
+4、[中国现代国家的起源](https://github.com/hankinghu/literature-books/blob/master/%E3%80%90%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BD%E3%80%91ePUBw.COM%20-%20%E4%B8%AD%E5%9B%BD%E7%8E%B0%E4%BB%A3%E5%9B%BD%E5%AE%B6%E7%9A%84%E8%B5%B7%E6%BA%90%E7%AD%89.zip)
+
+5、[中华帝国晚期的叛乱及其敌人：1796—1864年的军事化与社会结构](https://github.com/hankinghu/literature-books/blob/master/%E3%80%90%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BD%E3%80%91%E4%B8%AD%E5%8D%8E%E5%B8%9D%E5%9B%BD%E6%99%9A%E6%9C%9F%E7%9A%84%E5%8F%9B%E4%B9%B1%E5%8F%8A%E5%85%B6%E6%95%8C%E4%BA%BA%EF%BC%9A1796%E2%80%941864%E5%B9%B4%E7%9A%84%E5%86%9B%E4%BA%8B%E5%8C%96%E4%B8%8E%E7%A4%BE%E4%BC%9A%E7%BB%93%E6%9E%84-%E7%AD%89.zip)
+
+6、[日本中产阶级](https://github.com/hankinghu/literature-books/blob/master/%E3%80%90%E6%89%B9%E9%87%8F%E4%B8%8B%E8%BD%BD%E3%80%91%E6%97%A5%E6%9C%AC%E6%96%B0%E4%B8%AD%E4%BA%A7jj%E7%AD%89.zip)
+
+7、[中洲纪事](https://github.com/hankinghu/literature-books/blob/master/%E4%B8%AD%E5%B7%9E%E7%BA%AA%E4%BA%8B.txt)
+
+8、[人类简史](https://github.com/hankinghu/literature-books/blob/master/%E4%BA%BA%E7%B1%BB%E7%AE%80%E5%8F%B2.txt)
+
+9、[剑桥中国史](https://github.com/hankinghu/literature-books/blob/master/%E5%89%91%E6%A1%A5%E4%B8%AD%E5%9B%BD%E5%8F%B2.zip)
+
+10、[叫魂1768中国妖术大慌踪](https://github.com/hankinghu/literature-books/blob/master/%E5%8F%AB%E9%AD%821768%E4%B8%AD%E5%9B%BD%E5%A6%96%E6%9C%AF%E5%A4%A7%E6%85%8C%E8%B8%AA.txt)
+
+11、[大国悲剧：苏联解体的前因后果](https://github.com/hankinghu/literature-books/blob/master/%E5%A4%A7%E5%9B%BD%E6%82%B2%E5%89%A7%EF%BC%9A%E8%8B%8F%E8%81%94%E8%A7%A3%E4%BD%93%E7%9A%84%E5%89%8D%E5%9B%A0%E5%90%8E%E6%9E%9C.txt)
+
+12、[失落的一代](https://github.com/hankinghu/literature-books/blob/master/%E5%A4%B1%E8%90%BD%E7%9A%84%E4%B8%80%E4%BB%A3.txt)
+
+13、[夹边沟记事](https://github.com/hankinghu/literature-books/blob/master/%E5%A4%B9%E8%BE%B9%E6%B2%9F%E8%AE%B0%E4%BA%8B.rar)
+
+14、[定西孤儿院纪事](https://github.com/hankinghu/literature-books/blob/master/%E5%AE%9A%E8%A5%BF%E5%AD%A4%E5%84%BF%E9%99%A2%E7%AD%89.zip)
+
+15、[战天京](https://github.com/hankinghu/literature-books/blob/master/%E6%88%98%E5%A4%A9%E4%BA%AC.txt)
+
+16、[明朝那些事](https://github.com/hankinghu/literature-books/blob/master/%E6%98%8E%E6%9C%9D%E9%82%A3%E4%BA%9B%E4%BA%8B%E5%84%BF.txt)
+
+17、[北京法源寺](https://github.com/hankinghu/literature-books/blob/master/%E6%9D%8E%E6%95%96%E3%80%8A%E5%8C%97%E4%BA%AC%E6%B3%95%E6%BA%90%E5%AF%BA%E3%80%8B.txt)
+
+18、[流血的仕途](https://github.com/hankinghu/literature-books/blob/master/%E6%B5%81%E8%A1%80%E7%9A%84%E4%BB%95%E9%80%94%EF%BC%9A%E6%9D%8E%E6%96%AF%E4%B8%8E%E7%A7%A6%E5%B8%9D%E5%9B%BD.txt)
+
+19、[激荡三十年](https://github.com/hankinghu/literature-books/blob/master/%E6%BF%80%E8%8D%A1%E4%B8%89%E5%8D%81%E5%B9%B4.txt)
+
+20、[甘南纪事](https://github.com/hankinghu/literature-books/blob/master/%E7%94%98%E5%8D%97%E7%BA%AA%E4%BA%8B%E7%AD%89.zip)
+
+21、[血酬定律](https://github.com/hankinghu/literature-books/blob/master/%E8%A1%80%E9%85%AC%E5%AE%9A%E5%BE%8B.txt)
+
+22、
 ## 政治
 ## 文学
 ## 武侠
@@ -97,3 +141,5 @@
 21、[邓力群自述：十二个春秋](https://github.com/hankinghu/literature-books/blob/master/%E9%82%93%E5%8A%9B%E7%BE%A4%E8%87%AA%E8%BF%B0%EF%BC%9A%E5%8D%81%E4%BA%8C%E4%B8%AA%E6%98%A5%E7%A7%8B.txt)
 
 22、[邓小平时代 傅高义](https://github.com/hankinghu/literature-books/blob/master/%E9%82%93%E5%B0%8F%E5%B9%B3%E6%97%B6%E4%BB%A3-%E5%82%85%E9%AB%98%E4%B9%89.txt)
+
+23、[白石老人自述](https://github.com/hankinghu/literature-books/blob/master/%E7%99%BD%E7%9F%B3%E8%80%81%E4%BA%BA%E8%87%AA%E8%BF%B0.txt)
