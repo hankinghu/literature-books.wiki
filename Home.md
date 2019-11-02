@@ -1,5 +1,6 @@
-## Welcome to the literature-books wiki!
-花时间整理书籍：分为历史，政治，文学，武侠，心理学，经济，军事，人物传记等。
+## 看过的书籍整理
+花时间整理书籍：分为历史，政治，哲学、文学，武侠，心理学，经济，军事，人物传记等。
+
 ## 历史
 
 1、[全球通史](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E5%85%A8%E7%90%83%E9%80%9A%E5%8F%B2%E3%80%8B.txt)
@@ -139,6 +140,10 @@
 
 44、[血色浪漫](https://github.com/hankinghu/literature-books/blob/master/%E8%A1%80%E8%89%B2%E6%B5%AA%E6%BC%AB.txt)
 
+45、[黑铁时代](https://github.com/hankinghu/literature-books/blob/master/%E9%BB%91%E9%93%81%E6%97%B6%E4%BB%A3.txt)
+
+46、
+
 ## 武侠
 
 1、[侠客行](https://github.com/hankinghu/literature-books/blob/master/%E4%BE%A0%E5%AE%A2%E8%A1%8C.pdf)
@@ -181,6 +186,8 @@
 
 20、[雪山飞狐](https://github.com/hankinghu/literature-books/blob/master/%E9%9B%AA%E5%B1%B1%E9%A3%9E%E7%8B%90.pdf)
 
+21、[飞狐外传](https://github.com/hankinghu/literature-books/blob/master/%E9%BB%91%E9%93%81%E6%97%B6%E4%BB%A3.txt)
+
 ## 心理学
 
 1、[别和她说话](https://github.com/hankinghu/literature-books/blob/master/%E3%80%8A%E5%88%AB%E5%92%8C%E5%A5%B9%E8%AF%B4%E8%AF%9D%E3%80%8B%E9%81%87%E7%91%BE.txt)
@@ -195,7 +202,7 @@
 
 6、[苏菲的世界](https://github.com/hankinghu/literature-books/blob/master/%E8%8B%8F%E8%8F%B2%E7%9A%84%E4%B8%96%E7%95%8C.txt)
 
-7、
+7、[犯罪心理学](https://github.com/hankinghu/literature-books/blob/master/%E7%8A%AF%E7%BD%AA%E5%BF%83%E7%90%86%E5%AD%A6.txt)
 ## 经济金融
 1、[穷人的银行](https://github.com/hankinghu/literature-books/blob/master/%255B%E4%BC%A0%E8%AE%B0%255D%E7%A9%B7%E4%BA%BA%E7%9A%84%E9%93%B6%E8%A1%8C%E5%AE%B6.txt)
 
@@ -311,3 +318,5 @@
 22、[邓小平时代 傅高义](https://github.com/hankinghu/literature-books/blob/master/%E9%82%93%E5%B0%8F%E5%B9%B3%E6%97%B6%E4%BB%A3-%E5%82%85%E9%AB%98%E4%B9%89.txt)
 
 23、[白石老人自述](https://github.com/hankinghu/literature-books/blob/master/%E7%99%BD%E7%9F%B3%E8%80%81%E4%BA%BA%E8%87%AA%E8%BF%B0.txt)
+
+24、[黄河青山](https://github.com/hankinghu/literature-books/blob/master/%E9%BB%84%E6%B2%B3%E9%9D%92%E5%B1%B1.txt)
