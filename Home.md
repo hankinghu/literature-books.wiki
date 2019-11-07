@@ -602,3 +602,4 @@
 
 28、[蛤蟆的油](https://github.com/hankinghu/literature-books/blob/master/蛤蟆的油.txt)
 
+https://github.com/hankinghu/literature-books/blob/master/tupian/lADPBbCc1iBx9SHNAgDNAgA_512_512.jpg?raw=true
